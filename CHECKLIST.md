@@ -4,7 +4,7 @@
 
 - `useFetch` makes a request to the API whenever the URL changes
 
-- `useFetch` is defined in such a way that it works with it's current use in `App.vue`
+- `useFetch` is defined in such a way that it works with its current use in `App.vue`
 
 - `useRefDebounced` takes in a ref and a number of milliseconds to debounce the ref
 

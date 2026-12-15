@@ -37,11 +37,11 @@ Instead your definition of the 2 composables should work with the existing use o
 
 1. Takes a reactive ref (`aRef`) as the first argument
 
-2. Takes a number of milleseconds to debounce (`ms`) as the second argument
+2. Takes a number of milliseconds to debounce (`ms`) as the second argument
 
-3. Returns a readonly reactive ref that syncs with `aRef` after the prescribed number of millseconds
+3. Returns a readonly reactive ref that syncs with `aRef` after the prescribed number of milliseconds
 
-> 💡 HINT: You don't have to create the debouncing logic from scratch, instead you can call the included `debounce` function to update returned ref accoridingly
+> 💡 HINT: You don't have to create the debouncing logic from scratch, instead you can call the included `debounce` function to update returned ref accordingly
 
 ## The Result
 
